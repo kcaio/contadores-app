@@ -1,0 +1,153 @@
+
+.seletor-contador {
+  margin: 2rem 0;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+.switch-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 1rem;
+}
+
+.contador-label {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  color: #6c757d;
+  transition: all 0.3s ease;
+}
+
+.contador-label.ativo {
+  color: #fff;
+  background: #007bff;
+}
+
+/* Estilo do botão toggle do switch */
+.switch-toggle {
+  width: 60px;
+  height: 30px;
+  background: #dee2e6;
+  border: none;
+  border-radius: 15px;
+  position: relative;
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 0.3s ease;
+}
+
+.switch-toggle:hover {
+  background: #adb5bd;
+}
+
+/* Indicador interno do switch */
+.switch-indicator {
+  width: 26px;
+  height: 26px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  transition: left 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Posições do indicador */
+.switch-indicator.pos-a {
+  left: 2px;
+}
+
+.switch-indicator.pos-b {
+  left: 32px;
+}
+
+/* ESTILO DOS BOTÕES */
+
+.btn-incrementar {
+  background: linear-gradient(135deg, #28a745, #20c997);
+  color: white;
+  border: none;
+  padding: 18px 36px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 2rem 0;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+}
+
+.btn-incrementar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(40, 167, 69, 0.4);
+}
+
+.btn-incrementar:active {
+  transform: translateY(0);
+}
+
+.btn-resetar {
+  background: linear-gradient(135deg, #dc3545, #e35d6a);
+  color: white;
+  border: none;
+  padding: 18px 36px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 2rem 0;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+}
+
+.btn-resetar:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(220, 53, 69, 0.4);
+}
+
+.btn-resetar:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Estilo quando o botão de reset está desabilitado */
+.btn-resetar:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+  opacity: 0.6;
+  box-shadow: none;
+}
+
+/* Display dos contadores */
+.contadores-display {
+  display: flex;
+  justify-content: space-around;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+/* Display dos Botões */
+.btn-display {
+  display: flex;
+  justify-content: space-around;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.counter-wrapper {
+  flex: 1;
+  padding: 1.5rem;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  background: white;
+}
+
+.instrucoes {
+  color: #6c757d;
+  font-style: italic;
+  margin-top: 2rem;
+}
